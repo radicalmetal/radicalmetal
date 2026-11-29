@@ -3037,6 +3037,7 @@ textarea.w-select {
 .text-block {
   color: #faf1a0;
   padding: 10px;
+  width: 96%;
 }
 
 .divjessepic {
@@ -4552,7 +4553,7 @@ textarea.w-select {
     z-index: 5;
     grid-column-gap: 12px;
     grid-row-gap: 12px;
-    width: 75%;
+    width: 92%;
     margin-top: 0;
     position: relative;
   }
